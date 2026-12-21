@@ -4,21 +4,24 @@
 }
 
 .navbar {
-   width: 100%;
-   max-width: 1280px;
-   margin: 0 auto;
-   display: flex;
-   align-items: center;
-   justify-content: space-between;
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 24px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
 
 .logo {
     font-weight: bold;
     font-size: 20px;
+    white-space: nowrap;
 }
 
 .nav-links {
-    padding: 24px 0px;
+    padding: 24px 0;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -28,6 +31,11 @@
 .nav-links a {
     text-decoration: none;
     color: black;
+    transition: 0.2s;
+}
+
+.nav-links a:hover {
+    color: gray;
 }
 
 .btn {
@@ -37,8 +45,14 @@
     gap: 18px;
 }
 
+.btn a {
+    display: flex;
+    align-items: center;
+}
+
 .btn a svg {
     width: 22px;
+    height: 22px;
     color: black;
 }
 
@@ -48,4 +62,92 @@
     color: white;
     text-decoration: none;
     border-radius: 8px;
+    white-space: nowrap;
+}
+
+/* Hamburger Button */
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    color: black;
+}
+
+.menu-btn svg {
+    width: 26px;
+    height: 26px;
+}
+
+/* Mobile Navigation */
+
+.mobile-nav {
+    display: none;
+}
+
+/* Tablet and Mobile */
+
+@media screen and (max-width: 900px) {
+    .navbar {
+        padding: 18px 24px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .menu-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .mobile-nav {
+        display: flex;
+        flex-direction: column;
+        padding: 20px 24px;
+        gap: 20px;
+        border-top: 1px solid #e5e5e5;
+    }
+
+    .mobile-nav a {
+        text-decoration: none;
+        color: black;
+    }
+
+    .mobile-nav .sign-btn {
+        color: white;
+        text-align: center;
+    }
+
+    .btn .sign-btn {
+        display: none;
+    }
+}
+
+/* Small Mobile */
+
+@media screen and (max-width: 480px) {
+    .navbar {
+        padding: 16px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .btn {
+        gap: 12px;
+    }
+
+    .btn a svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .mobile-nav {
+        padding: 20px 16px;
+    }
 }
