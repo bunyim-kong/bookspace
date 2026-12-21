@@ -1,0 +1,16 @@
+@import './base.css';
+
+body {
+  font-family: var(--body);
+  background-color: rgb(243, 243, 243);
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: var(--head);
+}
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: auto 0;
+}
